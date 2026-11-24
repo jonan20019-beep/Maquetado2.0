@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | DELICIAS EL NONO
+
+    </title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@300;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="login-container">
+
+    <div class="glass-card login-card">
+        <div class="login-header">
+            <div class="logo" style="margin-bottom: 1rem;">DELICIAS EL NONO</div>
+            <h2>Bienvenido</h2>
+            <p style="color: var(--text-muted);">Ingresa tus credenciales para continuar</p>
+        </div>
+
+        <form>
+            <div class="form-group">
+                <label>Usuario / Email</label>
+                <input type="text" placeholder="ejemplo@correo.com" required>
+            </div>
+            <div class="form-group">
+                <label>Contraseña</label>
+                <input type="password" placeholder="••••••••" required>
+            </div>
+            
+            <div style="display: flex; justify-content: space-between; margin-bottom: 2rem; font-size: 0.85rem;">
+                <label style="display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
+                    <input type="checkbox" style="width: auto;"> Recordarme
+                </label>
+                <a href="#" style="color: var(--primary);">¿Olvidaste tu contraseña?</a>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%;">Iniciar Sesión</button>
+            <a href="index.html" class="btn btn-outline" style="width: 100%; margin-top: 1rem; text-align: center;">Volver al Inicio</a>
+        </form>
+
+        <div class="login-footer">
+            ¿No tienes una cuenta? <a href="#">Regístrate aquí</a>
+        </div>
+    </div>
+
+</body>
+</html>
