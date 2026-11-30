@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DELICIAS EL NONO | Restaurante Gourmet</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@300;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navegación -->
+    <nav>
+        <div class="logo">DELICIAS EL NONO</div>
+        <ul class="nav-links">
+            <li><a href="#menu">Menú</a></li>
+            <li><a href="#reservas">Reservas</a></li>
+            <li><a href="#pedidos">Pedidos</a></li>
+            <li><a href="#admin">Admin</a></li>
+        </ul>
+        <div class="nav-actions">
+            <a href="login.html" class="btn btn-outline">Registro / Login</a>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <header class="hero">
+        <h1>Experiencia Gastronómica</h1>
+        <p>Descubre el arte de la cocina minimalista y sabores que trascienden lo ordinario en un ambiente sofisticado.</p>
+        <div class="hero-btns">
+            <a href="#menu" class="btn btn-primary">Ver Menú</a>
+            <a href="#reservas" class="btn btn-outline">Reservar Mesa</a>
+        </div>
+    </header>
+
+    <!-- Menú -->
+    <section id="menu">
+        <div class="section-title">
+            <h2>Nuestra Carta</h2>
+            <div class="underline"></div>
+        </div>
+        
+        <div class="menu-grid">
+            <!-- Item 1 -->
+            <div class="glass-card menu-item">
+                <div class="admin-badge">Admin: Editar</div>
+                <img src="assets/dish1.png" alt="Plato Gourmet">
+                <div class="menu-info">
+                    <h3>Trufa Silvestre</h3>
+                    <span class="menu-price">$45.00</span>
+                </div>
+                <p>Hongos seleccionados, crema de trufa negra y microgreens orgánicos.</p>
+                <button class="btn btn-primary" style="width: 100%; margin-top: 1rem;">Pedir Ahora</button>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="glass-card menu-item">
+                <div class="admin-badge">Admin: Editar</div>
+                <img src="assets/dish2.png" alt="Pizza Artesanal">
+                <div class="menu-info">
+                    <h3>Marguerita Gold</h3>
+                    <span class="menu-price">$38.000</span>
+                </div>
+                <p>Masa madre fermentada por 48h, mozzarella buffala y albahaca fresca.</p>
+                <button class="btn btn-primary" style="width: 100%; margin-top: 1rem;">Pedir Ahora</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservas -->
+    <section id="reservas" style="background: var(--bg-overlay);">
+        <div class="section-title">
+            <h2>Gestionar Reservas</h2>
+            <p>Selecciona tu mesa y horario ideal.</p>
+            <div class="underline"></div>
+        </div>
+
+        <div class="form-container glass-card">
+            <div class="tables-grid">
+                <div class="table-node available">M1</div>
+                <div class="table-node available">M2</div>
+                <div class="table-node occupied">M3</div>
+                <div class="table-node available">M4</div>
+                <div class="table-node occupied">M5</div>
+                <div class="table-node available">M6</div>
+            </div>
+
+            <form>
+                <div class="form-group">
+                    <label>Fecha y Hora</label>
+                    <input type="datetime-local" required>
+                </div>
+                <div class="form-group">
+                    <label>Número de Personas</label>
+                    <select>
+                        <option>2 Personas</option>
+                        <option>4 Personas</option>
+                        <option>6+ Personas</option>
+                    </select>
+                </div>
+                <div class="btn btn-primary" style="text-align: center;">Confirmar Reservación</div>
+                <div class="btn btn-outline" style="text-align: center; margin-top: 1rem; width: 100%;">Modificar / Cancelar</div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Pedidos -->
+    <section id="pedidos">
+        <div class="section-title">
+            <h2>Detalles del Pedido</h2>
+            <div class="underline"></div>
+        </div>
+
+        <div class="form-container glass-card">
+            <form>
+                <div class="form-group">
+                    <label>Nombre Completo</label>
+                    <input type="text" placeholder="Tu nombre..." required>
+                </div>
+                <div class="form-group">
+                    <label>Dirección de Entrega</label>
+                    <textarea rows="3" placeholder="Calle, número, ciudad..."></textarea>
+                </div>
+                <div class="form-group">
+                    <label>Método de Pago</label>
+                    <select>
+                        <option>Tarjeta Crédito / Débito</option>
+                        <option>Banco Virtual (Transferencia)</option>
+                        <option>Pago Contra Entrega</option>
+                    </select>
+                </div>
+                
+                <div class="order-summary">
+                    <p style="display: flex; justify-content: space-between;"><span>Subtotal:</span> <span>$83.00</span></p>
+                    <p style="display: flex; justify-content: space-between; margin-top: 1rem; font-weight: 600;"><span>Total:</span> <span style="color: var(--primary);">$83.00</span></p>
+                </div>
+                
+                <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 2rem;">Finalizar Pedido</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Admin Section -->
+    <section id="admin" style="background: var(--bg-overlay);">
+        <div class="section-title">
+            <h2>Panel de Administración</h2>
+            <div class="underline"></div>
+        </div>
+
+        <div class="menu-grid">
+            <div class="glass-card admin-card">
+                <h3>Gestión de Menú</h3>
+                <p>Actualizar platos, precios y disponibilidad.</p>
+                <button class="btn btn-outline" style="margin-top: 1.5rem;">Ir a Gestión</button>
+            </div>
+            <div class="glass-card admin-card">
+                <h3>Gestión de Mesas</h3>
+                <p>Configurar horarios, estados de mesa y reservaciones.</p>
+                <button class="btn btn-outline" style="margin-top: 1.5rem;">Ir a Gestión</button>
+            </div>
+        </div>
+    </section>
+
+    <footer style="padding: 4rem 10%; text-align: center; border-top: 1px solid var(--glass-border);">
+        <p>&copy; 2026 DELICIAS EL NONO. Todos los derechos reservados.</p>
+        <p style="color: var(--text-muted); font-size: 0.8rem; margin-top: 1rem;">Windows • iOS • Android Ready</p>
+    </footer>
+
+</body>
+</html>
